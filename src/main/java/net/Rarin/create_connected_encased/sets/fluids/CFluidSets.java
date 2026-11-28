@@ -6,6 +6,8 @@ import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import fr.iglee42.createcasing.registries.EncasedPartialModels;
 import fr.iglee42.createcasing.registries.EncasedSprites;
 import fr.iglee42.createcasing.registries.EncasedTags;
+import net.Rarin.create_connected_encased.registries.CCEncasedPartialModels;
+import net.Rarin.create_connected_encased.registries.CCEncasedSprites;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -28,10 +30,33 @@ public class CFluidSets {
                     () -> EncasedPartialModels.BRASS_GAUGE, () -> EncasedPartialModels.BRASS_GAUGE_DIAL)
     );
 
-
     public static final CFluidSet COPPER = register("copper", options -> options
             .item(CommonMetal.COPPER.plates)
             .existingVessel(CCBlocks.FLUID_VESSEL)
+    );
+
+    public static final CFluidSet SHADOW_STEEL = register("shadow_steel", options -> options
+            .item(EncasedTags.EItemTags.SHADOW_STEEL_PLATES.tag)
+            .FluidBlocks(() -> CCEncasedSprites.SHADOW_STEEL_FLUID_TANK, () -> CCEncasedSprites.SHADOW_STEEL_FLUID_TANK_TOP, () -> CCEncasedSprites.SHADOW_STEEL_FLUID_TANK_INNER,
+                    () -> CCEncasedPartialModels.SHADOW_STEEL_GAUGE, () -> CCEncasedPartialModels.SHADOW_STEEL_GAUGE_DIAL)
+    );
+
+    public static final CFluidSet REFINED_RADIANCE = register("refined_radiance", options -> options
+            .item(EncasedTags.EItemTags.REFINED_RADIANCE_PLATES.tag)
+            .FluidBlocks(() -> CCEncasedSprites.REFINED_RADIANCE_FLUID_TANK, () -> CCEncasedSprites.REFINED_RADIANCE_FLUID_TANK_TOP, () -> CCEncasedSprites.REFINED_RADIANCE_FLUID_TANK_INNER,
+                    () -> CCEncasedPartialModels.REFINED_RADIANCE_GAUGE, () -> CCEncasedPartialModels.REFINED_RADIANCE_GAUGE_DIAL)
+    );
+
+    public static final CFluidSet INDUSTRIAL_IRON = register("industrial_iron", options -> options
+            .item(EncasedTags.EItemTags.INDUSTRIAL_IRON_PLATES.tag)
+            .FluidBlocks(() -> CCEncasedSprites.INDUSTRIAL_IRON_FLUID_TANK, () -> CCEncasedSprites.INDUSTRIAL_IRON_FLUID_TANK_TOP, () -> CCEncasedSprites.INDUSTRIAL_IRON_FLUID_TANK_INNER,
+                    () -> CCEncasedPartialModels.INDUSTRIAL_IRON_GAUGE, () -> CCEncasedPartialModels.INDUSTRIAL_IRON_GAUGE_DIAL)
+    );
+
+    public static final CFluidSet WEATHERED_IRON = register("weathered_iron", options -> options
+            .item(EncasedTags.EItemTags.WEATHERED_IRON_PLATES.tag)
+            .FluidBlocks(() -> CCEncasedSprites.WEATHERED_IRON_FLUID_TANK, () -> CCEncasedSprites.WEATHERED_IRON_FLUID_TANK_TOP, () -> CCEncasedSprites.WEATHERED_IRON_FLUID_TANK_INNER,
+                    () -> CCEncasedPartialModels.WEATHERED_IRON_GAUGE, () -> CCEncasedPartialModels.WEATHERED_IRON_GAUGE_DIAL)
     );
 
     public static final CFluidSet ZINC = register("zinc", options -> options

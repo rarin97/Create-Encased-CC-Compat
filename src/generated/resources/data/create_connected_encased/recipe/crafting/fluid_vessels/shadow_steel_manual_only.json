@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "create_connected:fluid_vessels"
+    },
+    {
+      "tag": "c:plates/shadow_steel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_connected_encased:shadow_steel_fluid_vessel"
+  }
+}

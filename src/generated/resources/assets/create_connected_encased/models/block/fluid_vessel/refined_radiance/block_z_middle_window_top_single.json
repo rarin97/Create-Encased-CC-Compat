@@ -1,0 +1,13 @@
+{
+  "parent": "create_connected:block/fluid_vessel/block_z_middle_window_top_single",
+  "textures": {
+    "0": "createcasing:block/fluid_tank_top/refined_radiance",
+    "1": "createcasing:block/fluid_tank/refined_radiance",
+    "3": "createcasing:block/fluid_tank_window/refined_radiance",
+    "4": "createcasing:block/fluid_tank_inner/refined_radiance",
+    "5": "createcasing:block/fluid_tank_window_single/refined_radiance",
+    "6": "create_connected_encased:block/fluid_container_window/refined_radiance",
+    "7": "create_connected_encased:block/fluid_container_window_single/refined_radiance",
+    "particle": "createcasing:block/fluid_tank/refined_radiance"
+  }
+}

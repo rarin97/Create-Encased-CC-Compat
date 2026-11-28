@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/steam_engine/gauge",
+  "textures": {
+    "0": "create_connected_encased:block/gauge/weathered_iron",
+    "particle": "create_connected_encased:block/gauge/weathered_iron"
+  }
+}

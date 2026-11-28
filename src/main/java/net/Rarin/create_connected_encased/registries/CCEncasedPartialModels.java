@@ -11,6 +11,11 @@ public class CCEncasedPartialModels {
     public static final List<PartialModel> ALL_ENCASED_MODELS = new ArrayList<>();
     public static final PartialModel
 
+            SHADOW_STEEL_GAUGE = block("gauge/shadow_steel/gauge"), SHADOW_STEEL_GAUGE_DIAL = block("gauge/shadow_steel/gauge_dial"),
+            REFINED_RADIANCE_GAUGE = block("gauge/refined_radiance/gauge"), REFINED_RADIANCE_GAUGE_DIAL = block("gauge/refined_radiance/gauge_dial"),
+            INDUSTRIAL_IRON_GAUGE = block("gauge/industrial_iron/gauge"), INDUSTRIAL_IRON_GAUGE_DIAL = block("gauge/industrial_iron/gauge_dial"),
+            WEATHERED_IRON_GAUGE = block("gauge/weathered_iron/gauge"), WEATHERED_IRON_GAUGE_DIAL = block("gauge/weathered_iron/gauge_dial"),
+
             MLDEG_SHEAR_PIN = block("shear_pin/mldeg");
 
     public static final Map<String, PartialModel> SHEAR_PIN_MODELS = new HashMap<>();

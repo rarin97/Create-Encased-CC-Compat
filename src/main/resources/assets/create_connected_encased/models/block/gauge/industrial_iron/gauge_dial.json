@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/steam_engine/gauge_dial",
+  "textures": {
+    "0": "create_connected_encased:block/gauge/industrial_iron",
+    "particle": "create_connected_encased:block/gauge/industrial_iron"
+  }
+}

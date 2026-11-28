@@ -2,6 +2,10 @@
   "values": [
     "create_connected_encased:andesite_fluid_vessel",
     "create_connected_encased:brass_fluid_vessel",
+    "create_connected_encased:shadow_steel_fluid_vessel",
+    "create_connected_encased:refined_radiance_fluid_vessel",
+    "create_connected_encased:industrial_iron_fluid_vessel",
+    "create_connected_encased:weathered_iron_fluid_vessel",
     "create_connected_encased:zinc_fluid_vessel",
     "create_connected:fluid_vessel"
   ]

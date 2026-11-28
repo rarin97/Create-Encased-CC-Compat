@@ -1,0 +1,13 @@
+{
+  "parent": "create_connected:block/fluid_vessel/block_x_negative_window_top_single",
+  "textures": {
+    "0": "createcasing:block/fluid_tank_top/industrial_iron",
+    "1": "createcasing:block/fluid_tank/industrial_iron",
+    "3": "createcasing:block/fluid_tank_window/industrial_iron",
+    "4": "createcasing:block/fluid_tank_inner/industrial_iron",
+    "5": "createcasing:block/fluid_tank_window_single/industrial_iron",
+    "6": "create_connected_encased:block/fluid_container_window/industrial_iron",
+    "7": "create_connected_encased:block/fluid_container_window_single/industrial_iron",
+    "particle": "createcasing:block/fluid_tank/industrial_iron"
+  }
+}

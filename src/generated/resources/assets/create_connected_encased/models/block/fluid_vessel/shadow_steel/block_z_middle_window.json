@@ -1,0 +1,13 @@
+{
+  "parent": "create_connected:block/fluid_vessel/block_z_middle_window",
+  "textures": {
+    "0": "createcasing:block/fluid_tank_top/shadow_steel",
+    "1": "createcasing:block/fluid_tank/shadow_steel",
+    "3": "createcasing:block/fluid_tank_window/shadow_steel",
+    "4": "createcasing:block/fluid_tank_inner/shadow_steel",
+    "5": "createcasing:block/fluid_tank_window_single/shadow_steel",
+    "6": "create_connected_encased:block/fluid_container_window/shadow_steel",
+    "7": "create_connected_encased:block/fluid_container_window_single/shadow_steel",
+    "particle": "createcasing:block/fluid_tank/shadow_steel"
+  }
+}
