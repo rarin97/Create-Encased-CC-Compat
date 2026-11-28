@@ -1,0 +1,8 @@
+{
+  "parent": "create_connected:block/dashboard/block",
+  "textures": {
+    "1_7": "create_connected_encased:block/dashboard/creative",
+    "4": "create_connected_encased:block/dashboard_frame/creative",
+    "particle": "create:block/creative_casing"
+  }
+}

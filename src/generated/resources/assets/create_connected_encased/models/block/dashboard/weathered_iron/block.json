@@ -1,0 +1,8 @@
+{
+  "parent": "create_connected:block/dashboard/block",
+  "textures": {
+    "1_7": "create_connected_encased:block/dashboard/weathered_iron",
+    "4": "create_connected_encased:block/dashboard_frame/weathered_iron",
+    "particle": "create:block/weathered_iron_block"
+  }
+}

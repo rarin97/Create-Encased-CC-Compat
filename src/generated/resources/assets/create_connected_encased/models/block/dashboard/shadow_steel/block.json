@@ -1,0 +1,8 @@
+{
+  "parent": "create_connected:block/dashboard/block",
+  "textures": {
+    "1_7": "create_connected_encased:block/dashboard/shadow_steel",
+    "4": "create_connected_encased:block/dashboard_frame/shadow_steel",
+    "particle": "create:block/shadow_steel_casing"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "create_connected:block/dashboard/block_open",
+  "textures": {
+    "1_7": "create_connected_encased:block/dashboard/refined_radiance",
+    "4": "create_connected_encased:block/dashboard_frame_open/refined_radiance",
+    "particle": "create:block/refined_radiance_casing"
+  }
+}

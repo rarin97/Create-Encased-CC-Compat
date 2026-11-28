@@ -31,12 +31,14 @@ public class CCasingSets {
             .existingCentrifugalClutch(() -> CCBlocks.CENTRIFUGAL_CLUTCH.get())
             .existingFreewheelClutch(() -> CCBlocks.FREEWHEEL_CLUTCH.get())
             .existingOverstressClutch(() -> CCBlocks.OVERSTRESS_CLUTCH.get())
+            .dashboard()
     );
 
     public static final CCasingSet BRASS = register("brass", new CCasingSet.Options()
             .item(CommonMetal.BRASS.plates)
             .ctSprite(() -> AllSpriteShifts.BRASS_CASING)
             .existingCasing(() -> AllBlocks.BRASS_CASING.get())
+            .existingDashboard(() -> CCBlocks.DASHBOARD.get())
             .kineticBlocks()
             .parallelGearbox()
             .sixWayGearbox()
@@ -50,6 +52,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet RAILWAY = register("railway", new CCasingSet.Options()
@@ -59,6 +62,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet SHADOW_STEEL = register("shadow_steel", new CCasingSet.Options()
@@ -68,6 +72,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet REFINED_RADIANCE = register("refined_radiance", new CCasingSet.Options()
@@ -77,6 +82,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet CREATIVE = register("creative", new CCasingSet.Options()
@@ -86,6 +92,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet INDUSTRIAL_IRON = register("industrial_iron", new CCasingSet.Options()
@@ -95,6 +102,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet WEATHERED_IRON = register("weathered_iron", new CCasingSet.Options()
@@ -104,6 +112,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static final CCasingSet ZINC = register("zinc", new CCasingSet.Options()
@@ -113,6 +122,7 @@ public class CCasingSets {
             .kineticBlocks()
             .GearboxBlocks()
             .ClutchBlocks()
+            .dashboard()
     );
 
     public static CCasingSet register(String id, CCasingSet.Options options) {

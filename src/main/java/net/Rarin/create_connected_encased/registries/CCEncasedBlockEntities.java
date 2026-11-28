@@ -2,6 +2,8 @@ package net.Rarin.create_connected_encased.registries;
 
 import com.hlysine.create_connected.content.brake.BrakeBlockEntity;
 import com.hlysine.create_connected.content.centrifugalclutch.CentrifugalClutchBlockEntity;
+import com.hlysine.create_connected.content.dashboard.DashboardBlockEntity;
+import com.hlysine.create_connected.content.dashboard.DashboardRenderer;
 import com.hlysine.create_connected.content.fluidvessel.FluidVesselBlock;
 import com.hlysine.create_connected.content.fluidvessel.FluidVesselBlockEntity;
 import com.hlysine.create_connected.content.fluidvessel.FluidVesselRenderer;
@@ -101,6 +103,11 @@ public class CCEncasedBlockEntities {
             .renderer(() -> SplitShaftRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<DashboardBlockEntity> DASHBOARD = REGISTRATE
+            .blockEntity("dashboard", DashboardBlockEntity::new)
+            .renderer(() -> DashboardRenderer::new)
+            .register();
+
     public static BlockEntityEntry<FluidVesselBlockEntity> FLUID_VESSEL(String name, BlockEntry<? extends FluidVesselBlock> block) {
         return REGISTRATE
                 .blockEntity(name + "_fluid_vessel", FluidVesselBlockEntity::new)
@@ -135,6 +142,7 @@ public class CCEncasedBlockEntities {
         register(event, CENTRIFUGAL_CLUTCH.get(), CCasingSet::getCentrifugalClutch, CCasingSet::doesGenerateCentrifugalClutch);
         register(event, FREEWHEEL_CLUTCH.get(), CCasingSet::getFreewheelClutch, CCasingSet::doesGenerateFreewheelClutch);
         register(event, OVERSTRESS_CLUTCH.get(), CCasingSet::getOverstressClutch, CCasingSet::doesGenerateOverstressClutch);
+        register(event, DASHBOARD.get(), CCasingSet::getDashboard, CCasingSet::doesGenerateDashboard);
 
         registerTransmission(event, SHEAR_PIN.get(), CTransmissionSet::getShearPin, CTransmissionSet::doesGenerateShearPin, CTransmissionSet::getShearPinBlockEntityType);
     }

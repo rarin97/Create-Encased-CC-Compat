@@ -29,6 +29,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
     private @Nullable Supplier<? extends Block> centrifugalClutchBlock;
     private @Nullable Supplier<? extends Block> freewheelClutchBlock;
     private @Nullable Supplier<? extends Block> overstressClutchBlock;
+    private @Nullable Supplier<? extends Block> dashboardBlock;
 
     private final boolean casing;
     private final boolean chainCogwheel;
@@ -40,6 +41,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
     private final boolean centrifugalClutch;
     private final boolean freewheelClutch;
     private final boolean overstressClutch;
+    private final boolean dashboard;
 
     protected CCasingSet(String name, Options options) {
         super(name, options);
@@ -57,6 +59,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         centrifugalClutch = options.centrifugalClutch;
         freewheelClutch = options.freewheelClutch;
         overstressClutch = options.overstressClutch;
+        dashboard = options.dashboard;
 
         if (options.existingVerticalParallelGearboxItem != null)
             verticalParallelGearboxBlockItem = options.existingVerticalParallelGearboxItem;
@@ -71,6 +74,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         if (options.existingCentrifugalClutch != null) centrifugalClutchBlock = options.existingCentrifugalClutch;
         if (options.existingFreewheelClutch != null) freewheelClutchBlock = options.existingFreewheelClutch;
         if (options.existingOverstressClutch != null) overstressClutchBlock = options.existingOverstressClutch;
+        if (options.existingDashboard != null) dashboardBlock = options.existingDashboard;
     }
 
     public boolean doesGenerateCasing() {
@@ -111,6 +115,10 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
 
     public boolean doesGenerateOverstressClutch() {
         return overstressClutch;
+    }
+
+    public boolean doesGenerateDashboard() {
+        return dashboard;
     }
 
     @Nullable
@@ -166,6 +174,11 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
     @Nullable
     public Supplier<? extends Block> getOverstressClutchSupplier() {
         return overstressClutchBlock;
+    }
+
+    @Nullable
+    public Supplier<? extends Block> getDashboardSupplier() {
+        return dashboardBlock;
     }
 
     @Nullable
@@ -233,6 +246,11 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         return overstressClutchBlock == null ? null : overstressClutchBlock.get();
     }
 
+    @Nullable
+    public Block getDashboard() {
+        return dashboardBlock == null ? null : dashboardBlock.get();
+    }
+
     public void setCasing(@Nonnull Supplier<? extends Block> casing) {
         if (getCasingSupplier() != null)
             throw new UnsupportedOperationException("You cannot modify a casing that has already been referenced");
@@ -293,6 +311,12 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         overstressClutchBlock = overstressClutch;
     }
 
+    public void setDashboard(@Nonnull Supplier<? extends Block> dashboard) {
+        if (getDashboardSupplier() != null)
+            throw new UnsupportedOperationException("You cannot modify a dashboard that has already been referenced");
+        dashboardBlock = dashboard;
+    }
+
     public void setVerticalParallelGearboxItem(@Nonnull Supplier<? extends BlockItem> gearbox) {
         if (getVerticalParallelGearboxItemSupplier() != null)
             throw new UnsupportedOperationException("You cannot modify a vertical gearbox item that has already been referenced");
@@ -330,7 +354,8 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
                 getInvertedClutch(),
                 getCentrifugalClutch(),
                 getFreewheelClutch(),
-                getOverstressClutch()
+                getOverstressClutch(),
+                getDashboard()
         ).filter(Objects::nonNull).toList();
     }
 
@@ -346,6 +371,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         private boolean centrifugalClutch;
         private boolean freewheelClutch;
         private boolean overstressClutch;
+        private boolean dashboard;
 
         private @Nullable Supplier<? extends BlockItem> existingVerticalParallelGearboxItem;
         private @Nullable Supplier<? extends BlockItem> existingVerticalSixWayGearboxItem;
@@ -359,6 +385,7 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         private @Nullable Supplier<? extends Block> existingCentrifugalClutch;
         private @Nullable Supplier<? extends Block> existingFreewheelClutch;
         private @Nullable Supplier<? extends Block> existingOverstressClutch;
+        private @Nullable Supplier<? extends Block> existingDashboard;
 
         public Options() {
             ctSprite = null;
@@ -420,6 +447,11 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
 
         public Options overstressClutch() {
             this.overstressClutch = true;
+            return this;
+        }
+
+        public Options dashboard() {
+            this.dashboard = true;
             return this;
         }
 
@@ -492,6 +524,12 @@ public class CCasingSet extends SetBase<CCasingSet, CCasingSet.Options> {
         Options existingOverstressClutch(Supplier<? extends Block> overstressClutch) {
             existingOverstressClutch = overstressClutch;
             this.overstressClutch = false;
+            return this;
+        }
+
+        Options existingDashboard(Supplier<? extends Block> dashboard) {
+            existingDashboard = dashboard;
+            this.dashboard = false;
             return this;
         }
 

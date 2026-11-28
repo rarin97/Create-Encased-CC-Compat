@@ -18,6 +18,7 @@ import net.neoforged.neoforge.client.model.generators.ModelFile;
 
 import java.util.Objects;
 
+import static com.hlysine.create_connected.content.dashboard.DashboardBlock.OPEN;
 import static com.hlysine.create_connected.content.freewheelclutch.FreewheelClutchBlock.UNCOUPLED;
 
 public class CCEncasedBlockStateGens extends EncasedBlockStateGens {
@@ -277,6 +278,27 @@ public class CCEncasedBlockStateGens extends EncasedBlockStateGens {
         return null;
     }
 
+    public static <T> Function<BlockState, ModelFile> dashboardModel(RegistrateProvider p, String casing) {
+        if (isValidProvider(p))
+            return state -> {
+                boolean open = state.getValue(OPEN);
+                return Objects.requireNonNull(createModelInBlock(p, "dashboard/" + casing + "/block" + (open ? "_open" : "")))
+                        .parent(new ModelFile.UncheckedModelFile("create_connected:block/dashboard/block" + (open ? "_open" : "")))
+                        .texture("1_7", getDashboardTexture(casing))
+                        .texture("4", getDashboardFrameTexture(casing, open))
+                        .texture("particle", getCasingTexture(casing));
+            };
+        return null;
+    }
+
+    public static ModelFile dashboardItemModel(RegistrateProvider p, String casing) {
+        return Objects.requireNonNull(createModelInBlock(p, "dashboard/" + casing + "/item"))
+                .parent(new ModelFile.UncheckedModelFile("create_connected:block/dashboard/block_open"))
+                .texture("1_7", getDashboardTexture(casing))
+                .texture("4", getDashboardFrameTexture(casing, true))
+                .texture("particle", getCasingTexture(casing));
+    }
+
     public static String getChainWheelSideTexture(String casing) {
         return casing.equals("normal") ? "create_connected:block/encased_chain_cogwheel" : "create_connected_encased:block/encased_chain_cogwheel/" + casing;
     }
@@ -312,5 +334,13 @@ public class CCEncasedBlockStateGens extends EncasedBlockStateGens {
 
     public static String getOverstressClutchTexture(String casing, boolean powered, boolean state) {
         return casing.equals("normal") ? "create_connected:block/overstress_clutch_" + (powered ? "on" : "off") : "create_connected_encased:block/overstress_clutch_" + (state ? "on" : "off") + (powered ? "_powered" : "") + "/" + casing;
+    }
+
+    public static String getDashboardFrameTexture(String casing, boolean open) {
+        return casing.equals("normal") ? "create_connected:block/dashboard_frame" + (open ? "_open" : "") : "create_connected_encased:block/dashboard_frame" + (open ? "_open" : "") + "/" + casing;
+    }
+
+    public static String getDashboardTexture(String casing) {
+        return casing.equals("normal") ? "create_connected:block/dashboard" : "create_connected_encased:block/dashboard/" + casing;
     }
 }

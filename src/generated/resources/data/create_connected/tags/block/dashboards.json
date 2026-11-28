@@ -1,0 +1,14 @@
+{
+  "values": [
+    "create_connected_encased:andesite_dashboard",
+    "create_connected_encased:copper_dashboard",
+    "create_connected_encased:railway_dashboard",
+    "create_connected_encased:shadow_steel_dashboard",
+    "create_connected_encased:refined_radiance_dashboard",
+    "create_connected_encased:creative_dashboard",
+    "create_connected_encased:industrial_iron_dashboard",
+    "create_connected_encased:weathered_iron_dashboard",
+    "create_connected_encased:zinc_dashboard",
+    "create_connected:dashboard"
+  ]
+}

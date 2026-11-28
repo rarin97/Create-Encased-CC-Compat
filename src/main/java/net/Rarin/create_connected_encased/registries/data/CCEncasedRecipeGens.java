@@ -45,6 +45,7 @@ public class CCEncasedRecipeGens extends DeployingRecipeGen {
             addRecipes(set, CCEncasedTags.EItemTags.CENTRIFUGAL_CLUTCHS, CCasingSet::getCentrifugalClutch);
             addRecipes(set, CCEncasedTags.EItemTags.FREEWHEEL_CLUTCHS, CCasingSet::getFreewheelClutch);
             addRecipes(set, CCEncasedTags.EItemTags.OVERSTRESS_CLUTCHS, CCasingSet::getOverstressClutch);
+            addRecipes(set, CCEncasedTags.EItemTags.DASHBOARDS, CCasingSet::getDashboard);
         }
 
         for (CTransmissionSet set : CTransmissionSets.getSets()) {

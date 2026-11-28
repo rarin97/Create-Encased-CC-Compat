@@ -54,6 +54,7 @@ public class CCEncasedRegistrateTags {
 			consumer.accept(CCEncasedTags.EBlockTags.CENTRIFUGAL_CLUTCHS, CCEncasedTags.EItemTags.CENTRIFUGAL_CLUTCHS, set.getCentrifugalClutch());
 			consumer.accept(CCEncasedTags.EBlockTags.FREEWHEEL_CLUTCHS, CCEncasedTags.EItemTags.FREEWHEEL_CLUTCHS, set.getFreewheelClutch());
 			consumer.accept(CCEncasedTags.EBlockTags.OVERSTRESS_CLUTCHS, CCEncasedTags.EItemTags.OVERSTRESS_CLUTCHS, set.getOverstressClutch());
+			consumer.accept(CCEncasedTags.EBlockTags.DASHBOARDS, CCEncasedTags.EItemTags.DASHBOARDS, set.getDashboard());
 
 		});
 

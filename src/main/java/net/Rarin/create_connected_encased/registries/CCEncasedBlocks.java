@@ -5,6 +5,7 @@ import com.hlysine.create_connected.content.fluidvessel.FluidVesselItem;
 import com.hlysine.create_connected.content.parallelgearbox.ParallelGearboxBlock;
 import com.hlysine.create_connected.content.shearpin.ShearPinBlock;
 import com.hlysine.create_connected.registries.CCDisplaySources;
+import com.hlysine.create_connected.registries.CCDisplayTargets;
 import com.hlysine.create_connected.registries.CCMountedStorageTypes;
 import com.simibubi.create.api.connectivity.ConnectivityHandler;
 import com.simibubi.create.api.contraption.BlockMovementChecks;
@@ -40,6 +41,7 @@ import java.util.function.Function;
 import java.util.function.Supplier;
 
 import static com.simibubi.create.api.behaviour.display.DisplaySource.displaySource;
+import static com.simibubi.create.api.behaviour.display.DisplayTarget.displayTarget;
 import static com.simibubi.create.api.behaviour.movement.MovementBehaviour.movementBehaviour;
 import static com.simibubi.create.api.contraption.storage.fluid.MountedFluidStorageType.mountedFluidStorage;
 import static com.simibubi.create.foundation.data.TagGen.axeOrPickaxe;
@@ -201,6 +203,22 @@ public class CCEncasedBlocks {
                 .register();
     }
 
+    public static BlockEntry<CustomDashboardBlock> createDashboard(String name) {
+        return REGISTRATE.block(name + "_dashboard", p -> new CustomDashboardBlock(p, name))
+                .initialProperties(SharedProperties::stone)
+                .properties(p -> p.noOcclusion().mapColor(MapColor.PODZOL))
+                .addLayer(() -> RenderType::cutoutMipped)
+                .transform(axeOrPickaxe())
+                .transform(displayTarget(CCDisplayTargets.DASHBOARD))
+                .blockstate((c, p) -> p.horizontalBlock(c.get(), dashboardModel(p, name)))
+                .tag(CCEncasedTags.EBlockTags.DASHBOARDS.tag)
+                .item()
+                .tag(CCEncasedTags.EItemTags.DASHBOARDS.tag)
+                .model((c, p) -> p.getBuilder(c.getName()).parent(dashboardItemModel(p, name)))
+                .build()
+                .register();
+    }
+
     public static BlockEntry<CustomFluidVesselBlock> createFluidVessel(String name, CTSpriteShiftEntry sideSprite, CTSpriteShiftEntry topSprite, CTSpriteShiftEntry innerSprite, Supplier<BlockEntityType<? extends FluidVesselBlockEntity>> beType) {
         return REGISTRATE.block(name + "_fluid_vessel", p -> new CustomFluidVesselBlock(p, beType))
                 .initialProperties(SharedProperties::copperMetal)
@@ -283,6 +301,9 @@ public class CCEncasedBlocks {
 
             if (set.doesGenerateOverstressClutch())
                 set.setOverstressClutch(createOverstressClutch(set.getName()));
+
+            if (set.doesGenerateDashboard())
+                set.setDashboard(createDashboard(set.getName()));
 
         });
 
