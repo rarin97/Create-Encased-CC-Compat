@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.At;
 public class BoilerDataMixin {
 
     @WrapOperation(method = "evaluate",at = @At(value = "INVOKE", target = "Lcom/tterrag/registrate/util/entry/BlockEntry;has(Lnet/minecraft/world/level/block/state/BlockState;)Z",ordinal = 0))
-    private boolean encased$allowAllEngine(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
+    private boolean createConnectedEncased$allowAllEngine(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
         if (state.getBlock() instanceof SteamEngineBlock) {
             return true;
         }
@@ -22,7 +22,7 @@ public class BoilerDataMixin {
     }
 
     @WrapOperation(method = "evaluate",at = @At(value = "INVOKE", target = "Lcom/tterrag/registrate/util/entry/BlockEntry;has(Lnet/minecraft/world/level/block/state/BlockState;)Z",ordinal = 1))
-    private boolean encased$allowAllWhistle(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
+    private boolean createConnectedEncased$allowAllWhistle(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
         if (state.getBlock() instanceof WhistleBlock) {
             return true;
         }
@@ -30,7 +30,7 @@ public class BoilerDataMixin {
     }
 
     @WrapOperation(method = "checkPipeOrganAdvancement",at = @At(value = "INVOKE", target = "Lcom/tterrag/registrate/util/entry/BlockEntry;has(Lnet/minecraft/world/level/block/state/BlockState;)Z",ordinal = 0))
-    private boolean encased$allowAllWhistleForChecks(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
+    private boolean createConnectedEncased$allowAllWhistleForChecks(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
         if (state.getBlock() instanceof WhistleBlock) {
             return true;
         }

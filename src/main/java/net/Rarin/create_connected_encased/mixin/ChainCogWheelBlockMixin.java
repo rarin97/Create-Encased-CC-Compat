@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class ChainCogWheelBlockMixin {
 
     @Inject(method = "updateShape", at = @At("HEAD"), cancellable = true)
-    private void encased$dontConnectToInvalidCustom(BlockState stateIn, Direction face, BlockState neighbour, LevelAccessor worldIn,
+    private void createConnectedEncased$dontConnectToInvalidCustom(BlockState stateIn, Direction face, BlockState neighbour, LevelAccessor worldIn,
                                                     BlockPos currentPos, BlockPos facingPos, CallbackInfoReturnable<BlockState> cir) {
 
         Block self = stateIn.getBlock();
@@ -32,7 +32,7 @@ public class ChainCogWheelBlockMixin {
          * Disconnect the two
          */
         if (selfCustom != otherCustom) {
-            cir.setReturnValue(createCasing$disconnect(stateIn, face));
+            cir.setReturnValue(createConnectedEncased$disconnect(stateIn, face));
             return;
         }
 
@@ -45,13 +45,13 @@ public class ChainCogWheelBlockMixin {
             CustomChainDriveBlock otherDrive = (CustomChainDriveBlock) other;
 
             if (!selfDrive.getType().equals(otherDrive.getType())) {
-                cir.setReturnValue(createCasing$disconnect(stateIn, face));
+                cir.setReturnValue(createConnectedEncased$disconnect(stateIn, face));
             }
         }
     }
 
     @Inject(method = "areBlocksConnected", at = @At("HEAD"), cancellable = true)
-    private static void encased$dontConnectCustom(BlockState state, BlockState other, Direction facing, CallbackInfoReturnable<Boolean> cir) {
+    private static void createConnectedEncased$dontConnectCustom(BlockState state, BlockState other, Direction facing, CallbackInfoReturnable<Boolean> cir) {
 
         boolean isCustom = state.getBlock() instanceof CustomChainDriveBlock;
         boolean isOtherCustom = other.getBlock() instanceof CustomChainDriveBlock;
@@ -78,7 +78,7 @@ public class ChainCogWheelBlockMixin {
     }
 
     @Unique
-    private BlockState createCasing$disconnect(BlockState stateIn, Direction face) {
+    private BlockState createConnectedEncased$disconnect(BlockState stateIn, Direction face) {
 
         ChainDriveBlock.Part part = stateIn.getValue(ChainDriveBlock.PART);
         Direction.Axis axis = stateIn.getValue(ChainDriveBlock.AXIS);

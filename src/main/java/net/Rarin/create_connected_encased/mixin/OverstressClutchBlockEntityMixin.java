@@ -15,7 +15,7 @@ import static com.hlysine.create_connected.content.overstressclutch.OverstressCl
 public class OverstressClutchBlockEntityMixin {
 
     @Inject(method = "tick", at = @At("HEAD"))
-    private void scheduleTick(CallbackInfo ci) {
+    private void createConnectedEncased$scheduleTick(CallbackInfo ci) {
         OverstressClutchBlockEntity be = (OverstressClutchBlockEntity) (Object) this;
         Level level = be.getLevel();
 

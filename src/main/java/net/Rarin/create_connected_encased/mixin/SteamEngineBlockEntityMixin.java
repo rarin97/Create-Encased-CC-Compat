@@ -25,7 +25,7 @@ public class SteamEngineBlockEntityMixin extends BlockEntity {
     }
 
     @Inject(method = "isValid", at = @At(value = "HEAD"),cancellable = true)
-    private void encased$allowAllTanks(CallbackInfoReturnable<Boolean> cir){
+    private void createConnectedEncased$allowAllTanks(CallbackInfoReturnable<Boolean> cir){
         if (level == null) return;
         Direction dir = SteamEngineBlock.getConnectedDirection(getBlockState()).getOpposite();
         BlockState state = level.getBlockState(getBlockPos().relative(dir));
@@ -35,7 +35,7 @@ public class SteamEngineBlockEntityMixin extends BlockEntity {
     }
 
     @WrapOperation(method = "tick", at = @At(value = "INVOKE", target = "Lcom/tterrag/registrate/util/entry/BlockEntry;has(Lnet/minecraft/world/level/block/state/BlockState;)Z"))
-    private boolean encased$allowAllEngineTick(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
+    private boolean createConnectedEncased$allowAllEngineTick(BlockEntry<?> instance, BlockState state, Operation<Boolean> original){
         if (state.getBlock() instanceof SteamEngineBlock) return true;
         return original.call(instance,state);
     }

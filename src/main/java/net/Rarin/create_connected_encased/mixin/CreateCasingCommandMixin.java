@@ -21,7 +21,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class CreateCasingCommandMixin {
 
     @Inject(method = "placeBlocks", at = @At("TAIL"))
-    private void placeMyBlocks(CommandContext<CommandSourceStack> source, CallbackInfoReturnable<Integer> cir) {
+    private void createConnectedEncased$placeMyBlocks(CommandContext<CommandSourceStack> source, CallbackInfoReturnable<Integer> cir) {
         ServerLevel level = source.getSource().getLevel();
         if (!source.getSource().isPlayer()) {
             return;
@@ -43,7 +43,7 @@ public class CreateCasingCommandMixin {
     }
 
     @Inject(method = "placeBlocksWithFilter", at = @At("TAIL"))
-    private void placeMyBlocksWithFilter(CommandContext<CommandSourceStack> source, CallbackInfoReturnable<Integer> cir) {
+    private void createConnectedEncased$placeMyBlocksWithFilter(CommandContext<CommandSourceStack> source, CallbackInfoReturnable<Integer> cir) {
         ServerLevel level = source.getSource().getLevel();
         if (!source.getSource().isPlayer()) {
             return;

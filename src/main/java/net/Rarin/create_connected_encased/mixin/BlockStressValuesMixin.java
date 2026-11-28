@@ -26,7 +26,7 @@ public class BlockStressValuesMixin {
     }
 
     @Inject(method = "getImpact", at = @At("HEAD"), cancellable = true)
-    private static void encased$impact(Block block, CallbackInfoReturnable<Double> cir) {
+    private static void createConnectedEncased$impact(Block block, CallbackInfoReturnable<Double> cir) {
         if (!BuiltInRegistries.BLOCK.getKey(block).getNamespace().equals(CCEncased.ID))
             return;
 
@@ -40,7 +40,7 @@ public class BlockStressValuesMixin {
     }
 
     @Inject(method = "getCapacity", at = @At("HEAD"), cancellable = true)
-    private static void encased$capacity(Block block, CallbackInfoReturnable<Double> cir) {
+    private static void createConnectedEncased$capacity(Block block, CallbackInfoReturnable<Double> cir) {
         if (!BuiltInRegistries.BLOCK.getKey(block).getNamespace().equals(CCEncased.ID))
             return;
 

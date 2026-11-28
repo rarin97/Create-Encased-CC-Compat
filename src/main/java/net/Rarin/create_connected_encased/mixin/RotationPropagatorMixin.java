@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(value = RotationPropagator.class, remap = false)
 public class RotationPropagatorMixin {
     @Inject(method = "getRotationSpeedModifier(Lcom/simibubi/create/content/kinetics/base/KineticBlockEntity;Lcom/simibubi/create/content/kinetics/base/KineticBlockEntity;)F", at = @At(value = "INVOKE", target = "Lcom/simibubi/create/content/kinetics/chainDrive/ChainDriveBlock;areBlocksConnected(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)Z"), cancellable = true)
-    private static void handleChainCogwheels(KineticBlockEntity from, KineticBlockEntity to, CallbackInfoReturnable<Float> cir) {
+    private static void createConnectedEncased$handleChainCogwheels(KineticBlockEntity from, KineticBlockEntity to, CallbackInfoReturnable<Float> cir) {
         final BlockState stateFrom = from.getBlockState();
         final BlockState stateTo = to.getBlockState();
         Block fromBlock = stateFrom.getBlock();

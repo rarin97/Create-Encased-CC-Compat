@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.At;
 public class FluidVesselItemMixin {
 
     @WrapOperation(method = "tryMultiPlace", at = @At(value = "INVOKE", target = "Lcom/simibubi/create/api/connectivity/ConnectivityHandler;partAt(Lnet/minecraft/world/level/block/entity/BlockEntityType;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/entity/BlockEntity;"))
-    private <T extends BlockEntity & IMultiBlockEntityContainer> T workWithCustomTanks(BlockEntityType<?> type, BlockGetter level, BlockPos pos, Operation<T> original) {
+    private <T extends BlockEntity & IMultiBlockEntityContainer> T createConnectedEncased$workWithCustomTanks(BlockEntityType<?> type, BlockGetter level, BlockPos pos, Operation<T> original) {
         if (level.getBlockState(pos).getBlock() instanceof CustomFluidVesselBlock tank)
             return ConnectivityHandler.partAt(tank.getBlockEntityType(), level, pos);
         return original.call(type, level, pos);
