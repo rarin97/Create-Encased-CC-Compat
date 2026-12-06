@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-29T09:27:22.9754173	Registrate Provider for create_connected_encased [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.21.1	2026-11-29T21:35:25.3894959	Registrate Provider for create_connected_encased [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 b19eb9821f13638a798cfd5fe230bc6ee6b24026 assets/create_connected_encased/blockstates/acacia_shear_pin.json
 5bf5433391e06f6c15704c71a0892dc0347682be assets/create_connected_encased/blockstates/andesite_dashboard.json
 bd1f3e83d404f359e00f820fa067fdd5e637518b assets/create_connected_encased/blockstates/andesite_fluid_vessel.json
@@ -111,8 +111,8 @@ d96c2f22b2ec514116e3636035079a5424d93e62 assets/create_connected_encased/blockst
 4acac667403d3d69144d31822c9fc93f84aa1ba8 assets/create_connected_encased/blockstates/zinc_parallel_gearbox.json
 adbeb66033ee741cf0037da092fbcf8fbcb3dd2d assets/create_connected_encased/blockstates/zinc_shear_pin.json
 5e52855480e36971a998ba9ff5775dd40649b847 assets/create_connected_encased/blockstates/zinc_six_way_gearbox.json
-bb2143754b12e76f2c548c1db3296bfb45be5ddc assets/create_connected_encased/lang/en_ud.json
-10732f9307d0e233c53b8fe38565194b587471ca assets/create_connected_encased/lang/en_us.json
+81bb60db303e90ce8aed261c65fcac7701af7a6e assets/create_connected_encased/lang/en_ud.json
+2b322e6a6a0660f8bffc4731c526f9381b6c30e1 assets/create_connected_encased/lang/en_us.json
 32da532c86b10300133f8293f8fb88037e935767 assets/create_connected_encased/models/block/brake/brass/block.json
 0f29535e1f8128904fd400cecdc4794303c3c6c1 assets/create_connected_encased/models/block/brake/brass/block_powered.json
 746d5c524377c46d4a2bd1058a8d41b0de33cb5f assets/create_connected_encased/models/block/brake/brass/item.json

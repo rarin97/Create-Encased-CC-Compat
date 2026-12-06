@@ -52,6 +52,10 @@
   "block.create_connected_encased.shadow_steel_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
   "block.create_connected_encased.shadow_steel_vertical_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
 
+  "block.create_connected_encased.shadow_steel_fluid_vessel.tooltip.behaviour1": "_Cycle_ window shapes.",
+  "block.create_connected_encased.shadow_steel_fluid_vessel.tooltip.condition1": "When R-Clicked with Wrench",
+  "block.create_connected_encased.shadow_steel_fluid_vessel.tooltip.summary": "A _horizontal_ fluid tank. Less efficient when used as a boiler.",
+
   "block.create_connected_encased.refined_radiance_brake.tooltip.summary": "A device that produces _immense stress_ when powered, halting the network by _overstressing_ it.",
   "block.create_connected_encased.refined_radiance_gearbox.tooltip.summary": "A gearbox where the rotation direction of all 4 sides are _independently configurable with a wrench_.",
   "block.create_connected_encased.refined_radiance_centrifugal_clutch.tooltip.summary": "A clutch that is only _coupled_ if the _input RPM_ meets a configurable threshold.",
@@ -62,6 +66,10 @@
   "block.create_connected_encased.refined_radiance_overstress_clutch.tooltip.summary": "A clutch that _uncouples_ after a set delay when the network is _overstressed_.",
   "block.create_connected_encased.refined_radiance_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
   "block.create_connected_encased.refined_radiance_vertical_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
+
+  "block.create_connected_encased.refined_radiance_fluid_vessel.tooltip.behaviour1": "_Cycle_ window shapes.",
+  "block.create_connected_encased.refined_radiance_fluid_vessel.tooltip.condition1": "When R-Clicked with Wrench",
+  "block.create_connected_encased.refined_radiance_fluid_vessel.tooltip.summary": "A _horizontal_ fluid tank. Less efficient when used as a boiler.",
 
   "block.create_connected_encased.creative_brake.tooltip.summary": "A device that produces _immense stress_ when powered, halting the network by _overstressing_ it.",
   "block.create_connected_encased.creative_gearbox.tooltip.summary": "A gearbox where the rotation direction of all 4 sides are _independently configurable with a wrench_.",
@@ -85,6 +93,10 @@
   "block.create_connected_encased.industrial_iron_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
   "block.create_connected_encased.industrial_iron_vertical_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
 
+  "block.create_connected_encased.industrial_iron_fluid_vessel.tooltip.behaviour1": "_Cycle_ window shapes.",
+  "block.create_connected_encased.industrial_iron_fluid_vessel.tooltip.condition1": "When R-Clicked with Wrench",
+  "block.create_connected_encased.industrial_iron_fluid_vessel.tooltip.summary": "A _horizontal_ fluid tank. Less efficient when used as a boiler.",
+
   "block.create_connected_encased.weathered_iron_brake.tooltip.summary": "A device that produces _immense stress_ when powered, halting the network by _overstressing_ it.",
   "block.create_connected_encased.weathered_iron_gearbox.tooltip.summary": "A gearbox where the rotation direction of all 4 sides are _independently configurable with a wrench_.",
   "block.create_connected_encased.weathered_iron_centrifugal_clutch.tooltip.summary": "A clutch that is only _coupled_ if the _input RPM_ meets a configurable threshold.",
@@ -95,6 +107,10 @@
   "block.create_connected_encased.weathered_iron_overstress_clutch.tooltip.summary": "A clutch that _uncouples_ after a set delay when the network is _overstressed_.",
   "block.create_connected_encased.weathered_iron_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
   "block.create_connected_encased.weathered_iron_vertical_six_way_gearbox.tooltip.summary": "A gearbox with shafts on _all 6 sides_. Top and bottom spin at _half speed_.",
+
+  "block.create_connected_encased.weathered_iron_fluid_vessel.tooltip.behaviour1": "_Cycle_ window shapes.",
+  "block.create_connected_encased.weathered_iron_fluid_vessel.tooltip.condition1": "When R-Clicked with Wrench",
+  "block.create_connected_encased.weathered_iron_fluid_vessel.tooltip.summary": "A _horizontal_ fluid tank. Less efficient when used as a boiler.",
 
   "block.create_connected_encased.zinc_brake.tooltip.summary": "A device that produces _immense stress_ when powered, halting the network by _overstressing_ it.",
   "block.create_connected_encased.zinc_gearbox.tooltip.summary": "A gearbox where the rotation direction of all 4 sides are _independently configurable with a wrench_.",
