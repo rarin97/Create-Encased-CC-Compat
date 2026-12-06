@@ -35,6 +35,10 @@ public class CCEncasedPonderPlugin implements PonderPlugin {
                 .addStoryBoard("parallel_gearbox", ParallelGearboxScenes::parallelGearbox, AllCreatePonderTags.KINETIC_RELAYS);
         SCENE_HELPER.forComponents(CCasingSets.getSets().stream().filter(CCasingSet::doesGenerateParallelGearbox).map(CCasingSet::getVerticalParallelGearboxItem).toList())
                 .addStoryBoard("parallel_gearbox", ParallelGearboxScenes::parallelGearbox, AllCreatePonderTags.KINETIC_RELAYS);
+        SCENE_HELPER.forComponents(CCasingSets.getSets().stream().filter(CCasingSet::doesGenerateSixWayGearbox).map(CCasingSet::getSixWayGearbox).toList())
+                .addStoryBoard("six_way_gearbox", SixWayGearboxScenes::sixWayGearbox, AllCreatePonderTags.KINETIC_RELAYS);
+        SCENE_HELPER.forComponents(CCasingSets.getSets().stream().filter(CCasingSet::doesGenerateSixWayGearbox).map(CCasingSet::getVerticalSixWayGearboxItem).toList())
+                .addStoryBoard("six_way_gearbox", SixWayGearboxScenes::sixWayGearbox, AllCreatePonderTags.KINETIC_RELAYS);
         SCENE_HELPER.forComponents(CCasingSets.getSets().stream().filter(CCasingSet::doesGenerateDashboard).map(CCasingSet::getDashboard).toList())
                 .addStoryBoard("dashboard", DashboardScenes::dashboard, AllCreatePonderTags.DISPLAY_TARGETS);
     }
