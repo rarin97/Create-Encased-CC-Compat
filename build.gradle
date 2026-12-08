@@ -3,6 +3,8 @@ plugins {
     id 'maven-publish'
     id 'idea'
     id 'net.neoforged.moddev' version '2.0.140'
+    id 'dev.ithundxr.silk' version "1.0.1"
+    id 'me.modmuss50.mod-publish-plugin' version '2.2.0'
 }
 
 version = mod_version
@@ -120,6 +122,37 @@ publishing {
         maven {
             url = layout.projectDirectory.dir("repo")
         }
+    }
+}
+
+publishMods {
+    file = jar.archiveFile
+    changelog = silk.changelog
+    type = STABLE
+    modLoaders.add("neoforge")
+
+    modrinth {
+        accessToken = providers.environmentVariable("MODRINTH_TOKEN")
+        projectId = "z75uv1Pl"
+        minecraftVersions.add(minecraft_version)
+
+        requires {
+            id = "LNytGWDc"
+        }
+        requires {
+            id = "hSSqdyU1"
+        }
+        requires {
+            id = "Vg5TIO6d"
+        }
+    }
+
+    curseforge {
+        accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
+        projectId = "1721967"
+        minecraftVersions.add(minecraft_version)
+        client = true
+        server = true
     }
 }
 
